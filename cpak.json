@@ -4,7 +4,7 @@
   "name": "Opera",
   "description": "Browse the web with built-in privacy and productivity tools.",
   "version": "135.0.5973.133",
-  "image": "ghcr.io/containerpak/opera@sha256:a5a8d044060ffa12988583e1333d2058fba2a338700d185e4eeebc3744faace9",
+  "image": "ghcr.io/containerpak/opera@sha256:f96ad48ab3c4913d89bb321090bfd9412346cf6be50956b02f2900850587c7f8",
   "runtime_sources": [
     {
       "name": "opera-stable_135.0.5973.133_amd64.deb",
